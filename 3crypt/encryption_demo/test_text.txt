@@ -1,0 +1,6 @@
+=== Test Text File ===
+This file contains text for encryption testing.
+Multiple lines with different content.
+Special characters: !@#$%^&*()_+-=[]{}|;:,.<>?
+Unicode test: Привет мир! 你好世界! 🌍
+End of test file.

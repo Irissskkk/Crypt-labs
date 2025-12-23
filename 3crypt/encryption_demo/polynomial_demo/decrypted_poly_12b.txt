@@ -1,0 +1,4 @@
+Demonstration file for polynomial testing.
+This file will be encrypted with different polynomials.
+Content: ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789
+End of demonstration file.

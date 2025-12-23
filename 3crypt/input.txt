@@ -1,0 +1,8 @@
+=== Test File for Rijndael/AES Encryption ===
+Created: Dec  5 2025 15:21:23
+Size requested: 256 bytes
+
+This file contains test data for encryption demonstration.
+It includes various characters and patterns to test the cipher.
+
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*()

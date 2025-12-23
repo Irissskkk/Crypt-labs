@@ -1,0 +1,15 @@
+{
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "production_db",
+    "credentials": {
+      "username": "admin",
+      "password": "very_secret_password_12345"
+    }
+  },
+  "api_keys": {
+    "stripe": "sk_live_51Mn789AbCdEfGhIjKlMnOpQrStUvWxYz",
+    "aws": "AKIAIOSFODNN7EXAMPLE123456"
+  }
+}
